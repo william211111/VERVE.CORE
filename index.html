@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[BRAND NAME] — [PRODUCT NAME], a Formulated Botanical Compound</title>
+<meta name="description" content="[PRODUCT DESCRIPTION] — A precisely formulated botanical compound, developed around [PRODUCT BENEFIT] and disclosed ingredient sourcing.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="[BRAND NAME] — [PRODUCT NAME]">
+<meta property="og:description" content="[PRODUCT DESCRIPTION]">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/assets/og-image.jpg">
+
+<!-- Structured data (placeholder — replace identifiers before launch) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "[PRODUCT NAME]",
+  "brand": { "@type": "Brand", "name": "[BRAND NAME]" },
+  "description": "[PRODUCT DESCRIPTION]",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "[CURRENCY]",
+    "price": "[PRICE]",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,380;0,9..144,480;0,9..144,560;1,9..144,380&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Skip link -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" data-nav>
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">
+      <span class="nav__mark-symbol" aria-hidden="true">§</span>
+      <span class="nav__mark-text">[BRAND NAME]</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#story">Philosophy</a>
+      <a href="#product">The Formula</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#compounds">Compounds</a>
+      <a href="#journal">Journal</a>
+      <a href="#faq">Questions</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="#finder" class="nav__link-cta">Find your dose</a>
+      <a href="#shop" class="btn btn--nav">
+        <span>Shop</span>
+      </a>
+      <button class="nav__burger" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="nav__mobile" data-mobile-menu>
+    <a href="#story">Philosophy</a>
+    <a href="#product">The Formula</a>
+    <a href="#evidence">Evidence</a>
+    <a href="#compounds">Compounds</a>
+    <a href="#finder">Find your dose</a>
+    <a href="#journal">Journal</a>
+    <a href="#faq">Questions</a>
+    <a href="#shop" class="btn btn--primary">Shop [PRODUCT NAME]</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__field" aria-hidden="true">
+      <div class="hero__specimen-line"></div>
+      <div class="hero__specimen-line hero__specimen-line--2"></div>
+    </div>
+
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow" data-reveal>Specimen No. [XX] — [CATEGORY, e.g. Botanical Infusion]</p>
+        <h1 class="hero__headline" data-reveal>
+          A single dose,<br>
+          <em>measured</em> against<br>
+          what your body<br>
+          actually asks for.
+        </h1>
+        <p class="hero__sub" data-reveal>
+          [PRODUCT NAME] is formulated around [PRODUCT BENEFIT] —
+          disclosed ingredients, disclosed sourcing, no invented science.
+          [PRODUCT DESCRIPTION]
+        </p>
+        <div class="hero__actions" data-reveal>
+          <a href="#product" class="btn btn--primary">
+            <span>Discover the formula</span>
+          </a>
+          <a href="#finder" class="btn btn--ghost">
+            <span>Find your option</span>
+          </a>
+        </div>
+        <p class="hero__disclaimer" data-reveal>[MEDICAL DISCLAIMER — e.g. "This product is a dietary supplement and is not intended to diagnose, treat, cure, or prevent any disease."]</p>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__product-frame">
+          <div class="hero__product-placeholder">
+            <span>[PRODUCT PHOTOGRAPHY]</span>
+          </div>
+          <div class="hero__tag hero__tag--1">
+            <span class="hero__tag-label">Batch</span>
+            <span class="hero__tag-value">[LOT NUMBER]</span>
+          </div>
+          <div class="hero__tag hero__tag--2">
+            <span class="hero__tag-label">Verified by</span>
+            <span class="hero__tag-value">[THIRD-PARTY LAB]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__marquee" aria-hidden="true">
+      <div class="hero__marquee-track">
+        <span>[CERTIFICATION]</span><span>·</span>
+        <span>[CERTIFICATION]</span><span>·</span>
+        <span>Third-Party Tested</span><span>·</span>
+        <span>[SOURCING CLAIM]</span><span>·</span>
+        <span>[CERTIFICATION]</span><span>·</span>
+        <span>[CERTIFICATION]</span><span>·</span>
+        <span>Third-Party Tested</span><span>·</span>
+        <span>[SOURCING CLAIM]</span><span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. BRAND STORY ============ -->
+  <section class="story" id="story">
+    <div class="story__inner">
+      <p class="eyebrow" data-reveal>Philosophy</p>
+      <h2 class="story__headline" data-reveal>
+        We started because the wellness aisle had stopped telling the truth.
+      </h2>
+
+      <div class="story__columns">
+        <div class="story__col" data-reveal>
+          <span class="story__num">01</span>
+          <h3>The problem</h3>
+          <p>[BRAND PROBLEM STATEMENT — e.g. "Most functional beverages borrow the language of clinical science without the substance behind it: proprietary blends that hide dosages, claims without citations, ingredients without provenance."]</p>
+        </div>
+        <div class="story__col" data-reveal>
+          <span class="story__num">02</span>
+          <h3>Our position</h3>
+          <p>[BRAND PHILOSOPHY — e.g. "We publish what's inside, in what amount, and where it came from. If the evidence is preliminary, we say so. If it isn't there yet, we don't invent it."]</p>
+        </div>
+        <div class="story__col" data-reveal>
+          <span class="story__num">03</span>
+          <h3>What's different</h3>
+          <p>[DIFFERENTIATOR — e.g. "Every batch is tested by an independent lab before release, and the results are available to anyone who asks."]</p>
+        </div>
+      </div>
+
+      <blockquote class="story__quote" data-reveal>
+        <p>"[FOUNDER OR BRAND QUOTE — a short statement of intent, attributed to a real named person once supplied.]"</p>
+        <cite>— [FOUNDER NAME], [FOUNDER TITLE]</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ 3. PRODUCT EXPERIENCE ============ -->
+  <section class="product" id="product">
+    <div class="product__header">
+      <p class="eyebrow" data-reveal>The Formula</p>
+      <h2 data-reveal>Built from twelve disclosed components. Nothing proprietary, nothing hidden.</h2>
+    </div>
+
+    <div class="product__showcase">
+      <div class="product__showcase-visual">
+        <div class="product__hero-image" data-reveal>
+          <span>[PRODUCT PACKAGING PHOTOGRAPHY — 360° or hero shot]</span>
+        </div>
+      </div>
+
+      <div class="product__specs" data-reveal>
+        <dl class="spec-list">
+          <div class="spec-list__row">
+            <dt>Format</dt>
+            <dd>[FORMAT — e.g. loose-leaf infusion / capsule / powder]</dd>
+          </div>
+          <div class="spec-list__row">
+            <dt>Serving size</dt>
+            <dd>[SERVING SIZE]</dd>
+          </div>
+          <div class="spec-list__row">
+            <dt>Servings per unit</dt>
+            <dd>[SERVINGS PER UNIT]</dd>
+          </div>
+          <div class="spec-list__row">
+            <dt>Primary compounds</dt>
+            <dd>[INGREDIENT], [INGREDIENT], [INGREDIENT]</dd>
+          </div>
+          <div class="spec-list__row">
+            <dt>Sourcing</dt>
+            <dd>[SOURCING REGION / METHOD]</dd>
+          </div>
+          <div class="spec-list__row">
+            <dt>Testing</dt>
+            <dd>[THIRD-PARTY LAB], per batch</dd>
+          </div>
+          <div class="spec-list__row">
+            <dt>Shelf life</dt>
+            <dd>[SHELF LIFE]</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="product__variants" data-reveal>
+      <h3 class="product__variants-title">Available formats</h3>
+      <div class="variant-row" role="list">
+        <button class="variant-card" role="listitem" data-variant aria-pressed="true">
+          <span class="variant-card__swatch" style="--swatch:#5B6A54"></span>
+          <span class="variant-card__name">[VARIANT NAME 1]</span>
+          <span class="variant-card__desc">[VARIANT DESCRIPTION]</span>
+        </button>
+        <button class="variant-card" role="listitem" data-variant aria-pressed="false">
+          <span class="variant-card__swatch" style="--swatch:#A6672B"></span>
+          <span class="variant-card__name">[VARIANT NAME 2]</span>
+          <span class="variant-card__desc">[VARIANT DESCRIPTION]</span>
+        </button>
+        <button class="variant-card" role="listitem" data-variant aria-pressed="false">
+          <span class="variant-card__swatch" style="--swatch:#333B36"></span>
+          <span class="variant-card__name">[VARIANT NAME 3]</span>
+          <span class="variant-card__desc">[VARIANT DESCRIPTION]</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. SCIENCE / EVIDENCE ============ -->
+  <section class="evidence" id="evidence">
+    <div class="evidence__header">
+      <p class="eyebrow eyebrow--light" data-reveal>Evidence</p>
+      <h2 data-reveal>What we know, how it works, and where the evidence stops.</h2>
+    </div>
+
+    <div class="evidence__grid">
+      <article class="evidence__card" data-reveal>
+        <span class="evidence__card-num">01</span>
+        <h3>What we know</h3>
+        <p>[EVIDENCE-SUPPORTED SUMMARY — describe only what is substantiated by supplied research. Cite the source inline, e.g. "A [YEAR] study published in [JOURNAL] examined [MECHANISM]."]</p>
+        <a href="#research" class="evidence__card-link">View citation →</a>
+      </article>
+
+      <article class="evidence__card" data-reveal>
+        <span class="evidence__card-num">02</span>
+        <h3>How it works</h3>
+        <p>[MECHANISM EXPLANATION — plain-language description of the proposed mechanism of action, without overstating certainty. e.g. "[INGREDIENT] is understood to interact with [PATHWAY], based on [EVIDENCE TYPE]."]</p>
+      </article>
+
+      <article class="evidence__card" data-reveal>
+        <span class="evidence__card-num">03</span>
+        <h3>Research on file</h3>
+        <ul class="evidence__research-list" id="research">
+          <li>[CITATION 1 — Author, Journal, Year]</li>
+          <li>[CITATION 2 — Author, Journal, Year]</li>
+          <li>[CITATION 3 — Author, Journal, Year]</li>
+        </ul>
+      </article>
+
+      <article class="evidence__card evidence__card--boundary" data-reveal>
+        <span class="evidence__card-num">04</span>
+        <h3>What this does not claim</h3>
+        <p>[PRODUCT NAME] is [PRODUCT CATEGORY, e.g. "a dietary supplement"] and does not diagnose, treat, cure, or prevent any disease. [PRODUCT BENEFIT] claims are based on [EVIDENCE BASIS] and individual results will vary. This is not a substitute for advice from a qualified healthcare professional.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 5. INGREDIENT / COMPOUND EXPLORER ============ -->
+  <section class="compounds" id="compounds">
+    <div class="compounds__header">
+      <p class="eyebrow" data-reveal>The Laboratory</p>
+      <h2 data-reveal>Twelve compounds. Each one accounted for.</h2>
+      <p class="compounds__sub" data-reveal>Select a specimen to view its purpose, source, and the evidence behind it.</p>
+    </div>
+
+    <div class="compounds__lab" data-reveal>
+      <div class="compounds__index" role="tablist" aria-label="Compound index" data-compound-index>
+        <button class="compound-tab" role="tab" aria-selected="true" data-compound="0">
+          <span class="compound-tab__id">A01</span>
+          <span class="compound-tab__name">[INGREDIENT 1]</span>
+        </button>
+        <button class="compound-tab" role="tab" aria-selected="false" data-compound="1">
+          <span class="compound-tab__id">A02</span>
+          <span class="compound-tab__name">[INGREDIENT 2]</span>
+        </button>
+        <button class="compound-tab" role="tab" aria-selected="false" data-compound="2">
+          <span class="compound-tab__id">A03</span>
+          <span class="compound-tab__name">[INGREDIENT 3]</span>
+        </button>
+        <button class="compound-tab" role="tab" aria-selected="false" data-compound="3">
+          <span class="compound-tab__id">A04</span>
+          <span class="compound-tab__name">[INGREDIENT 4]</span>
+        </button>
+        <button class="compound-tab" role="tab" aria-selected="false" data-compound="4">
+          <span class="compound-tab__id">A05</span>
+          <span class="compound-tab__name">[INGREDIENT 5]</span>
+        </button>
+      </div>
+
+      <div class="compounds__detail" data-compound-detail>
+        <!-- Populated / progressively enhanced by script.js; static fallback below -->
+        <div class="compound-card" data-compound-panel="0">
+          <div class="compound-card__visual"><span>[INGREDIENT PHOTOGRAPHY / ILLUSTRATION]</span></div>
+          <div class="compound-card__body">
+            <span class="compound-card__id">Specimen A01</span>
+            <h3>[INGREDIENT 1]</h3>
+            <p class="compound-card__purpose">[PURPOSE — what it's included for]</p>
+
+            <dl class="compound-card__meta">
+              <div><dt>Amount per serving</dt><dd>[AMOUNT/CONCENTRATION]</dd></div>
+              <div><dt>Source</dt><dd>[SOURCE / ORIGIN]</dd></div>
+              <div><dt>Sourcing method</dt><dd>[SOURCING INFORMATION]</dd></div>
+            </dl>
+
+            <p class="compound-card__evidence">
+              <span class="tag-dotted">Evidence</span>
+              [RELEVANT EVIDENCE — one or two sentences describing the supporting research, with citation]
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. BENEFITS ============ -->
+  <section class="benefits" id="benefits">
+    <div class="benefits__header">
+      <p class="eyebrow" data-reveal>Formulated For</p>
+      <h2 data-reveal>What [PRODUCT NAME] is designed to support.</h2>
+    </div>
+
+    <div class="benefits__grid">
+      <article class="benefit-card" data-reveal>
+        <span class="benefit-card__mark" aria-hidden="true">◐</span>
+        <h3>[PRODUCT BENEFIT 1]</h3>
+        <p>Formulated to support [BENEFIT AREA], based on [EVIDENCE BASIS]. [OPTIONAL QUALIFYING DETAIL].</p>
+      </article>
+      <article class="benefit-card" data-reveal>
+        <span class="benefit-card__mark" aria-hidden="true">◑</span>
+        <h3>[PRODUCT BENEFIT 2]</h3>
+        <p>Developed around [MECHANISM], intended to help [BENEFIT AREA] as part of a broader routine.</p>
+      </article>
+      <article class="benefit-card" data-reveal>
+        <span class="benefit-card__mark" aria-hidden="true">◒</span>
+        <h3>[PRODUCT BENEFIT 3]</h3>
+        <p>May help support [BENEFIT AREA] for [TARGET USE CASE], though individual results will vary.</p>
+      </article>
+      <article class="benefit-card" data-reveal>
+        <span class="benefit-card__mark" aria-hidden="true">◓</span>
+        <h3>[PRODUCT BENEFIT 4]</h3>
+        <p>Designed to support [BENEFIT AREA] without [COMMON DRAWBACK OF ALTERNATIVES, if factually supported].</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 7. HOW IT WORKS ============ -->
+  <section class="steps" id="how-it-works">
+    <div class="steps__header">
+      <p class="eyebrow eyebrow--light" data-reveal>The Ritual</p>
+      <h2 data-reveal>Five steps, repeated daily.</h2>
+    </div>
+
+    <ol class="steps__list">
+      <li class="step" data-reveal>
+        <span class="step__num">01</span>
+        <div class="step__body">
+          <h3>Discover</h3>
+          <p>Learn what's inside and why, before you commit to anything.</p>
+        </div>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step__num">02</span>
+        <div class="step__body">
+          <h3>Choose</h3>
+          <p>Use the product finder or select a format directly based on [SELECTION CRITERIA].</p>
+        </div>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step__num">03</span>
+        <div class="step__body">
+          <h3>Use</h3>
+          <p>[USAGE INSTRUCTIONS — e.g. "Steep one serving in hot water for four minutes, once daily."]</p>
+        </div>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step__num">04</span>
+        <div class="step__body">
+          <h3>Track</h3>
+          <p>[TRACKING MECHANISM — e.g. "Log how you feel in the companion journal, if you choose to."]</p>
+        </div>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step__num">05</span>
+        <div class="step__body">
+          <h3>Continue</h3>
+          <p>Adjust frequency, pause, or cancel your subscription at any time.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ 8. PERSONALIZATION / PRODUCT FINDER ============ -->
+  <section class="finder" id="finder">
+    <div class="finder__header">
+      <p class="eyebrow" data-reveal>Find Your Option</p>
+      <h2 data-reveal>Three questions. No diagnosis — just a starting point.</h2>
+      <p class="finder__sub" data-reveal>This tool suggests a format based on your preferences. It does not assess your health and is not a substitute for advice from a healthcare professional.</p>
+    </div>
+
+    <div class="finder__widget" data-reveal>
+      <div class="finder__progress" aria-hidden="true">
+        <span class="finder__progress-fill" data-finder-progress></span>
+      </div>
+
+      <div class="finder__stage" data-finder-stage="0">
+        <span class="finder__step-label">Question 1 of 3</span>
+        <h3>How do you tend to take your daily routines?</h3>
+        <div class="finder__options">
+          <button class="finder-option" data-finder-choice>Slow — I like a ritual</button>
+          <button class="finder-option" data-finder-choice>Fast — I want it done in seconds</button>
+          <button class="finder-option" data-finder-choice>Flexible — either works</button>
+        </div>
+      </div>
+
+      <div class="finder__stage" data-finder-stage="1" hidden>
+        <span class="finder__step-label">Question 2 of 3</span>
+        <h3>What time of day fits best?</h3>
+        <div class="finder__options">
+          <button class="finder-option" data-finder-choice>Morning</button>
+          <button class="finder-option" data-finder-choice>Midday</button>
+          <button class="finder-option" data-finder-choice>Evening</button>
+        </div>
+      </div>
+
+      <div class="finder__stage" data-finder-stage="2" hidden>
+        <span class="finder__step-label">Question 3 of 3</span>
+        <h3>Any dietary considerations we should account for?</h3>
+        <div class="finder__options">
+          <button class="finder-option" data-finder-choice>None that I know of</button>
+          <button class="finder-option" data-finder-choice>[DIETARY CONSIDERATION 1]</button>
+          <button class="finder-option" data-finder-choice>I'd rather check with a professional first</button>
+        </div>
+      </div>
+
+      <div class="finder__result" data-finder-result hidden>
+        <span class="finder__step-label">Your starting point</span>
+        <h3 data-finder-result-title>[RECOMMENDED VARIANT NAME]</h3>
+        <p data-finder-result-body>[RESULT DESCRIPTION — a short, non-diagnostic recommendation based on the answers given.]</p>
+        <p class="finder__disclaimer">This suggestion is not medical advice. If you have a health condition, are pregnant or nursing, or take medication, consult a healthcare professional before use.</p>
+        <div class="finder__result-actions">
+          <a href="#shop" class="btn btn--primary"><span>Shop this option</span></a>
+          <button class="btn btn--ghost" data-finder-restart>Start over</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 9. CUSTOMER / SOCIAL PROOF ============ -->
+  <section class="proof" id="proof">
+    <div class="proof__header">
+      <p class="eyebrow eyebrow--light" data-reveal>In Practice</p>
+      <h2 data-reveal>Notes from people who use it.</h2>
+    </div>
+
+    <div class="proof__grid">
+      <figure class="proof-card proof-card--lg" data-reveal>
+        <blockquote>"[CUSTOMER TESTIMONIAL — first-person account, supplied by the brand once available.]"</blockquote>
+        <figcaption>[CUSTOMER NAME / INITIAL], <span>[VERIFIED PURCHASER — only if true]</span></figcaption>
+      </figure>
+      <figure class="proof-card" data-reveal>
+        <blockquote>"[CUSTOMER TESTIMONIAL]"</blockquote>
+        <figcaption>[CUSTOMER NAME / INITIAL]</figcaption>
+      </figure>
+      <figure class="proof-card" data-reveal>
+        <blockquote>"[CUSTOMER TESTIMONIAL]"</blockquote>
+        <figcaption>[CUSTOMER NAME / INITIAL]</figcaption>
+      </figure>
+      <figure class="proof-card" data-reveal>
+        <blockquote>"[CUSTOMER TESTIMONIAL]"</blockquote>
+        <figcaption>[CUSTOMER NAME / INITIAL]</figcaption>
+      </figure>
+    </div>
+    <p class="proof__footnote" data-reveal>Testimonials reflect individual experiences and are not a guarantee of results.</p>
+  </section>
+
+  <!-- ============ 10. COMPARISON ============ -->
+  <section class="compare" id="compare">
+    <div class="compare__header">
+      <p class="eyebrow" data-reveal>How It Differs</p>
+      <h2 data-reveal>A comparison of what's actually disclosed.</h2>
+    </div>
+
+    <div class="compare__table-wrap" data-reveal>
+      <table class="compare__table">
+        <thead>
+          <tr>
+            <th scope="col">Attribute</th>
+            <th scope="col" class="compare__table-highlight">[BRAND NAME]</th>
+            <th scope="col">Typical alternative</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Ingredient disclosure</th>
+            <td class="compare__table-highlight">Full amounts published</td>
+            <td>[TYPICAL PRACTICE, e.g. "Often listed as a proprietary blend"]</td>
+          </tr>
+          <tr>
+            <th scope="row">Independent testing</th>
+            <td class="compare__table-highlight">Every batch, [THIRD-PARTY LAB]</td>
+            <td>[TYPICAL PRACTICE]</td>
+          </tr>
+          <tr>
+            <th scope="row">Sourcing transparency</th>
+            <td class="compare__table-highlight">[SOURCING DETAIL]</td>
+            <td>[TYPICAL PRACTICE]</td>
+          </tr>
+          <tr>
+            <th scope="row">Subscription flexibility</th>
+            <td class="compare__table-highlight">Pause, skip, or cancel anytime</td>
+            <td>[TYPICAL PRACTICE]</td>
+          </tr>
+          <tr>
+            <th scope="row">Packaging</th>
+            <td class="compare__table-highlight">[PACKAGING DETAIL]</td>
+            <td>[TYPICAL PRACTICE]</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="compare__footnote" data-reveal>Comparisons reflect publicly disclosed practices at the time of writing and are not intended as claims about specific competitor products.</p>
+  </section>
+
+  <!-- ============ 11 & 12. SHOP + SUBSCRIPTION ============ -->
+  <section class="shop" id="shop">
+    <div class="shop__header">
+      <p class="eyebrow eyebrow--light" data-reveal>Shop</p>
+      <h2 data-reveal>Choose how you receive [PRODUCT NAME].</h2>
+    </div>
+
+    <div class="shop__panel" data-reveal>
+      <div class="shop__visual">
+        <span>[PRODUCT PHOTOGRAPHY — SHOP CONTEXT]</span>
+      </div>
+
+      <div class="shop__config">
+        <h3>[PRODUCT NAME]</h3>
+        <p class="shop__desc">[PRODUCT DESCRIPTION — one or two sentences]</p>
+
+        <div class="shop__field">
+          <span class="shop__field-label">Format</span>
+          <div class="shop__pill-group" role="radiogroup" aria-label="Format">
+            <button class="shop__pill" role="radio" aria-checked="true">[VARIANT NAME 1]</button>
+            <button class="shop__pill" role="radio" aria-checked="false">[VARIANT NAME 2]</button>
+            <button class="shop__pill" role="radio" aria-checked="false">[VARIANT NAME 3]</button>
+          </div>
+        </div>
+
+        <div class="shop__field">
+          <span class="shop__field-label">Purchase type</span>
+          <div class="shop__toggle" role="radiogroup" aria-label="Purchase type">
+            <button class="shop__toggle-btn is-active" role="radio" aria-checked="true" data-purchase="subscribe">
+              Subscribe <span class="shop__toggle-badge">Save [DISCOUNT]%</span>
+            </button>
+            <button class="shop__toggle-btn" role="radio" aria-checked="false" data-purchase="once">One-time</button>
+          </div>
+        </div>
+
+        <div class="shop__field" data-frequency-field>
+          <span class="shop__field-label">Delivery frequency</span>
+          <select class="shop__select" aria-label="Delivery frequency">
+            <option>Every 2 weeks</option>
+            <option selected>Every 4 weeks</option>
+            <option>Every 6 weeks</option>
+            <option>Every 8 weeks</option>
+          </select>
+        </div>
+
+        <div class="shop__field">
+          <span class="shop__field-label">Quantity</span>
+          <div class="shop__stepper">
+            <button aria-label="Decrease quantity" data-qty-decrease>−</button>
+            <span data-qty-value>1</span>
+            <button aria-label="Increase quantity" data-qty-increase>+</button>
+          </div>
+        </div>
+
+        <div class="shop__price-row">
+          <span class="shop__price" data-shop-price>[PRICE]</span>
+          <span class="shop__price-sub">per delivery · <a href="#subscription-info">manage anytime</a></span>
+        </div>
+
+        <button class="btn btn--primary btn--full">
+          <span>Add to bag — secure checkout</span>
+        </button>
+
+        <ul class="shop__assurances">
+          <li>[SHIPPING INFORMATION]</li>
+          <li>[RETURNS POLICY]</li>
+          <li>Pause, skip, or cancel your subscription anytime</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="subscription-info" id="subscription-info" data-reveal>
+      <h3>Managing your subscription</h3>
+      <div class="subscription-info__grid">
+        <div><span class="subscription-info__icon" aria-hidden="true">⏸</span><h4>Pause</h4><p>Pause deliveries anytime from your account. Resume whenever you're ready.</p></div>
+        <div><span class="subscription-info__icon" aria-hidden="true">⇥</span><h4>Skip</h4><p>Skip a single upcoming delivery without affecting your ongoing schedule.</p></div>
+        <div><span class="subscription-info__icon" aria-hidden="true">↻</span><h4>Adjust</h4><p>Change your format, frequency, or quantity between deliveries.</p></div>
+        <div><span class="subscription-info__icon" aria-hidden="true">×</span><h4>Cancel</h4><p>Cancel with no fee and no phone call required, at any time.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 13. EDUCATION / JOURNAL ============ -->
+  <section class="journal" id="journal">
+    <div class="journal__header">
+      <p class="eyebrow" data-reveal>The Journal</p>
+      <h2 data-reveal>Reading, not marketing.</h2>
+    </div>
+
+    <div class="journal__grid">
+      <article class="journal-card journal-card--lg" data-reveal>
+        <span class="journal-card__category">Science</span>
+        <div class="journal-card__image"><span>[ARTICLE IMAGE]</span></div>
+        <h3>[ARTICLE HEADLINE — e.g. "What the research actually says about [TOPIC]"]</h3>
+        <p>[ARTICLE EXCERPT — one or two sentences summarizing the piece.]</p>
+        <a href="#" class="journal-card__link">Read the piece →</a>
+      </article>
+      <article class="journal-card" data-reveal>
+        <span class="journal-card__category">Ingredients</span>
+        <h3>[ARTICLE HEADLINE]</h3>
+        <p>[ARTICLE EXCERPT]</p>
+        <a href="#" class="journal-card__link">Read →</a>
+      </article>
+      <article class="journal-card" data-reveal>
+        <span class="journal-card__category">Sourcing</span>
+        <h3>[ARTICLE HEADLINE]</h3>
+        <p>[ARTICLE EXCERPT]</p>
+        <a href="#" class="journal-card__link">Read →</a>
+      </article>
+      <article class="journal-card" data-reveal>
+        <span class="journal-card__category">Brand Journal</span>
+        <h3>[ARTICLE HEADLINE]</h3>
+        <p>[ARTICLE EXCERPT]</p>
+        <a href="#" class="journal-card__link">Read →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 14. FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="faq__header">
+      <p class="eyebrow eyebrow--light" data-reveal>Questions</p>
+      <h2 data-reveal>Everything worth asking before you order.</h2>
+    </div>
+
+    <div class="faq__list" data-reveal>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>What exactly is [PRODUCT NAME]?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>[PRODUCT DESCRIPTION — plain-language explanation of the product and category.]</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>How do I use it?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>[USAGE INSTRUCTIONS]</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>What's in it, exactly?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>The full ingredient list with amounts is available in <a href="#compounds">the Compound Explorer</a> and on every product label. We do not use proprietary blends.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>Where does everything come from?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>[SOURCING INFORMATION]</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>Is it safe? Who shouldn't use it?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>[SAFETY INFORMATION — including who should avoid the product, e.g. pregnancy, medication interactions, age restrictions]. Consult a healthcare professional if you are uncertain whether this product is appropriate for you.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>What's the evidence behind the claims?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>See our full <a href="#evidence">evidence summary</a>, including what is and isn't supported by current research.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>How does shipping work?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>[SHIPPING INFORMATION]</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>What's your returns policy?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>[RETURNS POLICY]</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>Can I pause or cancel my subscription?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>Yes — pause, skip, or cancel at any time from your account, with no fees and no phone call required.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <button class="faq-item__trigger" aria-expanded="false">
+          <span>How do I reach customer support?</span>
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-item__panel">
+          <p>[COMPANY INFORMATION — support email, hours, or contact form link]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 15. TRUST / TRANSPARENCY ============ -->
+  <section class="trust" id="trust">
+    <div class="trust__header">
+      <p class="eyebrow" data-reveal>Transparency</p>
+      <h2 data-reveal>What we test, and who checks our work.</h2>
+    </div>
+
+    <div class="trust__grid">
+      <div class="trust-card" data-reveal>
+        <span class="trust-card__num">01</span>
+        <h3>Testing</h3>
+        <p>[TESTING PROCESS — e.g. "Every batch is tested by an independent laboratory for identity, potency, and contaminants before release."]</p>
+      </div>
+      <div class="trust-card" data-reveal>
+        <span class="trust-card__num">02</span>
+        <h3>Sourcing</h3>
+        <p>[SOURCING INFORMATION]</p>
+      </div>
+      <div class="trust-card" data-reveal>
+        <span class="trust-card__num">03</span>
+        <h3>Manufacturing</h3>
+        <p>[MANUFACTURING INFORMATION — e.g. facility certifications, location, standards followed]</p>
+      </div>
+      <div class="trust-card" data-reveal>
+        <span class="trust-card__num">04</span>
+        <h3>Certifications</h3>
+        <div class="trust-card__badges">
+          <span class="badge">[CERTIFICATION]</span>
+          <span class="badge">[CERTIFICATION]</span>
+          <span class="badge">[CERTIFICATION]</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust__company" data-reveal>
+      <h3>Company information</h3>
+      <p>[COMPANY INFORMATION — legal entity name, registration, headquarters location]</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 16. FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <a href="#top" class="footer__mark">
+        <span aria-hidden="true">§</span> [BRAND NAME]
+      </a>
+      <p>[BRAND TAGLINE — one sentence]</p>
+
+      <form class="footer__newsletter" aria-label="Newsletter signup">
+        <label for="newsletter-email" class="sr-only">Email address</label>
+        <input type="email" id="newsletter-email" placeholder="Your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h4>Product</h4>
+        <a href="#product">The Formula</a>
+        <a href="#compounds">Compounds</a>
+        <a href="#compare">Comparison</a>
+        <a href="#shop">Shop</a>
+      </div>
+      <div class="footer__col">
+        <h4>Support</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#subscription-info">Subscriptions</a>
+        <a href="#">Contact us</a>
+        <a href="#">Shipping &amp; returns</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="#story">Philosophy</a>
+        <a href="#trust">Transparency</a>
+        <a href="#journal">Journal</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Accessibility</a>
+        <a href="#">[MEDICAL / HEALTH DISCLAIMER PAGE]</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__social" aria-label="Social links">
+    <a href="#">Instagram</a>
+    <a href="#">TikTok</a>
+    <a href="#">Pinterest</a>
+  </div>
+
+  <div class="footer__legal">
+    <p>© <span data-year></span> [COMPANY LEGAL NAME]. All rights reserved.</p>
+    <p class="footer__disclaimer">[FULL MEDICAL / REGULATORY DISCLAIMER — e.g. "These statements have not been evaluated by [REGULATORY BODY]. This product is not intended to diagnose, treat, cure, or prevent any disease. Consult your physician before use if you are pregnant, nursing, taking medication, or have a medical condition."]</p>
+  </div>
+</footer>
+
+<div class="cursor-dot" data-cursor aria-hidden="true"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
