@@ -94,17 +94,16 @@
 
     <div class="hero__grid">
       <div class="hero__copy">
-        <p class="eyebrow" data-reveal>Specimen No. [XX] — [CATEGORY, e.g. Botanical Infusion]</p>
+        <p class="eyebrow" data-reveal>Daily Health Formula — Powder</p>
         <h1 class="hero__headline" data-reveal>
-          A single dose,<br>
-          <em>measured</em> against<br>
-          what your body<br>
-          actually asks for.
+          Simplicity.<br>
+          <em>Intention.</em><br>
+          Consistency.
         </h1>
         <p class="hero__sub" data-reveal>
-          Verve Core is formulated around [PRODUCT BENEFIT] —
+          Verve Core is a daily energy and focus formula, mixed with water —
           disclosed ingredients, disclosed sourcing, no invented science.
-          [PRODUCT DESCRIPTION]
+          Your daily foundation for feeling your best.
         </p>
         <div class="hero__actions" data-reveal>
           <a href="#product" class="btn btn--primary">
@@ -119,12 +118,10 @@
 
       <div class="hero__visual">
         <div class="hero__product-frame">
-          <div class="hero__product-placeholder">
-            <span>[PRODUCT PHOTOGRAPHY]</span>
-          </div>
+          <img src="assets/verve-core-hero.jpg" alt="Verve Core Daily Health Formula powder, pouch, box, and stick pack with a glass of the mixed drink" class="hero__product-img" width="1536" height="1024" loading="eager">
           <div class="hero__tag hero__tag--1">
-            <span class="hero__tag-label">Batch</span>
-            <span class="hero__tag-value">[LOT NUMBER]</span>
+            <span class="hero__tag-label">Format</span>
+            <span class="hero__tag-value">30 Servings · 210g</span>
           </div>
           <div class="hero__tag hero__tag--2">
             <span class="hero__tag-label">Verified by</span>
@@ -185,13 +182,13 @@
   <section class="product" id="product">
     <div class="product__header">
       <p class="eyebrow" data-reveal>The Formula</p>
-      <h2 data-reveal>Built from twelve disclosed components. Nothing proprietary, nothing hidden.</h2>
+      <h2 data-reveal>Built from thirteen disclosed ingredients. Nothing proprietary, nothing hidden.</h2>
     </div>
 
     <div class="product__showcase">
       <div class="product__showcase-visual">
         <div class="product__hero-image" data-reveal>
-          <span>[PRODUCT PACKAGING PHOTOGRAPHY — 360° or hero shot]</span>
+          <img src="assets/verve-core-hero.jpg" alt="Verve Core pouch, box, stick pack, and mixed drink on a stone surface" loading="lazy">
         </div>
       </div>
 
@@ -199,19 +196,23 @@
         <dl class="spec-list">
           <div class="spec-list__row">
             <dt>Format</dt>
-            <dd>[FORMAT — e.g. loose-leaf infusion / capsule / powder]</dd>
+            <dd>Powder · mix with water</dd>
           </div>
           <div class="spec-list__row">
             <dt>Serving size</dt>
-            <dd>[SERVING SIZE]</dd>
+            <dd>Approx. 5.7g per serving (varies by raw material specification)</dd>
+          </div>
+          <div class="spec-list__row">
+            <dt>Net weight</dt>
+            <dd>210g per pouch</dd>
           </div>
           <div class="spec-list__row">
             <dt>Servings per unit</dt>
-            <dd>[SERVINGS PER UNIT]</dd>
+            <dd>30 servings</dd>
           </div>
           <div class="spec-list__row">
             <dt>Primary compounds</dt>
-            <dd>[INGREDIENT], [INGREDIENT], [INGREDIENT]</dd>
+            <dd>Yerba mate extract (1,500mg), green tea extract (500mg), L-theanine (100mg)</dd>
           </div>
           <div class="spec-list__row">
             <dt>Sourcing</dt>
@@ -219,7 +220,7 @@
           </div>
           <div class="spec-list__row">
             <dt>Testing</dt>
-            <dd>[THIRD-PARTY LAB], per batch</dd>
+            <dd>Third-party tested, per batch — [LAB NAME]</dd>
           </div>
           <div class="spec-list__row">
             <dt>Shelf life</dt>
@@ -294,55 +295,17 @@
   <section class="compounds" id="compounds">
     <div class="compounds__header">
       <p class="eyebrow" data-reveal>The Laboratory</p>
-      <h2 data-reveal>Twelve compounds. Each one accounted for.</h2>
-      <p class="compounds__sub" data-reveal>Select a specimen to view its purpose, source, and the evidence behind it.</p>
+      <h2 data-reveal>Thirteen ingredients. Each one accounted for.</h2>
+      <p class="compounds__sub" data-reveal>Select a specimen to view its amount, source, and role in the formula. Total: approx. 5.7g of powder per serving, depending on raw material specifications.</p>
     </div>
 
     <div class="compounds__lab" data-reveal>
       <div class="compounds__index" role="tablist" aria-label="Compound index" data-compound-index>
-        <button class="compound-tab" role="tab" aria-selected="true" data-compound="0">
-          <span class="compound-tab__id">A01</span>
-          <span class="compound-tab__name">[INGREDIENT 1]</span>
-        </button>
-        <button class="compound-tab" role="tab" aria-selected="false" data-compound="1">
-          <span class="compound-tab__id">A02</span>
-          <span class="compound-tab__name">[INGREDIENT 2]</span>
-        </button>
-        <button class="compound-tab" role="tab" aria-selected="false" data-compound="2">
-          <span class="compound-tab__id">A03</span>
-          <span class="compound-tab__name">[INGREDIENT 3]</span>
-        </button>
-        <button class="compound-tab" role="tab" aria-selected="false" data-compound="3">
-          <span class="compound-tab__id">A04</span>
-          <span class="compound-tab__name">[INGREDIENT 4]</span>
-        </button>
-        <button class="compound-tab" role="tab" aria-selected="false" data-compound="4">
-          <span class="compound-tab__id">A05</span>
-          <span class="compound-tab__name">[INGREDIENT 5]</span>
-        </button>
+        <!-- Tabs are rendered by script.js from the compoundData list -->
       </div>
 
       <div class="compounds__detail" data-compound-detail>
-        <!-- Populated / progressively enhanced by script.js; static fallback below -->
-        <div class="compound-card" data-compound-panel="0">
-          <div class="compound-card__visual"><span>[INGREDIENT PHOTOGRAPHY / ILLUSTRATION]</span></div>
-          <div class="compound-card__body">
-            <span class="compound-card__id">Specimen A01</span>
-            <h3>[INGREDIENT 1]</h3>
-            <p class="compound-card__purpose">[PURPOSE — what it's included for]</p>
-
-            <dl class="compound-card__meta">
-              <div><dt>Amount per serving</dt><dd>[AMOUNT/CONCENTRATION]</dd></div>
-              <div><dt>Source</dt><dd>[SOURCE / ORIGIN]</dd></div>
-              <div><dt>Sourcing method</dt><dd>[SOURCING INFORMATION]</dd></div>
-            </dl>
-
-            <p class="compound-card__evidence">
-              <span class="tag-dotted">Evidence</span>
-              [RELEVANT EVIDENCE — one or two sentences describing the supporting research, with citation]
-            </p>
-          </div>
-        </div>
+        <!-- Populated by script.js -->
       </div>
     </div>
   </section>
@@ -357,23 +320,23 @@
     <div class="benefits__grid">
       <article class="benefit-card" data-reveal>
         <span class="benefit-card__mark" aria-hidden="true">◐</span>
-        <h3>[PRODUCT BENEFIT 1]</h3>
-        <p>Formulated to support [BENEFIT AREA], based on [EVIDENCE BASIS]. [OPTIONAL QUALIFYING DETAIL].</p>
+        <h3>Clean &amp; transparent</h3>
+        <p>Formulated to support daily energy and focus, with every ingredient and amount disclosed on the label.</p>
       </article>
       <article class="benefit-card" data-reveal>
         <span class="benefit-card__mark" aria-hidden="true">◑</span>
-        <h3>[PRODUCT BENEFIT 2]</h3>
-        <p>Developed around [MECHANISM], intended to help [BENEFIT AREA] as part of a broader routine.</p>
+        <h3>Science-backed ingredients</h3>
+        <p>Developed around compounds with evidence behind their inclusion — see the full breakdown in <a href="#evidence">Evidence</a>.</p>
       </article>
       <article class="benefit-card" data-reveal>
         <span class="benefit-card__mark" aria-hidden="true">◒</span>
-        <h3>[PRODUCT BENEFIT 3]</h3>
-        <p>May help support [BENEFIT AREA] for [TARGET USE CASE], though individual results will vary.</p>
+        <h3>Third-party tested</h3>
+        <p>Every batch is verified by an independent lab before release. [LAB NAME] results available on request.</p>
       </article>
       <article class="benefit-card" data-reveal>
         <span class="benefit-card__mark" aria-hidden="true">◓</span>
-        <h3>[PRODUCT BENEFIT 4]</h3>
-        <p>Designed to support [BENEFIT AREA] without [COMMON DRAWBACK OF ALTERNATIVES, if factually supported].</p>
+        <h3>Made for everyday</h3>
+        <p>Designed to fit into a daily routine — one scoop, mixed with water, without a complicated ritual.</p>
       </article>
     </div>
   </section>
@@ -565,7 +528,7 @@
 
     <div class="shop__panel" data-reveal>
       <div class="shop__visual">
-        <span>[PRODUCT PHOTOGRAPHY — SHOP CONTEXT]</span>
+        <img src="assets/verve-core-hero.jpg" alt="Verve Core Daily Health Formula, 30 servings, 210g" loading="lazy">
       </div>
 
       <div class="shop__config">
